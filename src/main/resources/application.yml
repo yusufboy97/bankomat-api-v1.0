@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: bankomat-api
+
+# Version 1.0: ma'lumotlar bazasi YO'Q.
+# Mijozlar   -> Clients_Info.json
+# Tarix      -> Tranzaksiyalar.json
+# Ikkala fayl ham loyiha papkasida (pom.xml yonida) saqlanadi.
